@@ -1,9 +1,4 @@
-"""Binary min-heap and a top-k helper (used for ranking and autocomplete)."""
-
-
 class MinHeap:
-    """Array-backed binary heap. `less(a, b)` is True if a belongs nearer the root."""
-
     def __init__(self, less):
         self._a = []
         self._less = less
@@ -47,11 +42,6 @@ class MinHeap:
 
 
 def top_k(items, k, better):
-    """Best `k` items, best first. `better(a, b)` is True if a outranks b.
-
-    Keeps a size-k heap whose root is the *worst* kept item, so choosing the
-    top k of n items costs O(n log k) instead of sorting everything.
-    """
     heap = MinHeap(lambda a, b: better(b, a))
     for item in items:
         if len(heap) < k:
