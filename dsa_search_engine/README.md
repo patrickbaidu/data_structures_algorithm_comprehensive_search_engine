@@ -13,7 +13,7 @@ NLP libraries. Only the Python standard library is used (`os`, `math`, `time`,
 - **Ranked results** for single-word and multi-word queries, with highlighted snippets.
   Click a result title to read the full document right inside the same window (centered bold header, "Back to results" button).
 
-## How to run
+## How to Run
 1. Install Python 3.8+ (Tkinter ships with the standard Windows/macOS installers;
    on Debian/Ubuntu run `sudo apt install python3-tk`).
 2. Put the shared dataset in `dataset/docs/` (so the files are `dataset/docs/doc01_....txt` …).
@@ -26,15 +26,15 @@ NLP libraries. Only the Python standard library is used (`os`, `math`, `time`,
 GUI keys: type to see suggestions · **↓** move into the list · **Enter**/click choose one ·
 **Tab** takes the first suggestion · **Esc** closes the list · **Enter** in the bar searches.
 
-## Run the tests
+## Run the Tests
 ```
 python run_tests.py
 ```
 Checks the engine against `dataset/STANDARD_TEST_CASES.md` (5 search queries, 4 autocomplete
 prefixes, 7 typos) and prints PASS/FAIL for each.
 
-## Data structures and algorithms
-| Feature | Data structure / algorithm | File |
+## Data Structures and Algorithms
+| Feature | Data Structure / Algorithm | File |
 |---|---|---|
 | Indexing | Inverted index (hash table: term → doc → positions) | `inverted_index.py` |
 | Ranking | TF-IDF + title boost + phrase bonus + coverage factor | `inverted_index.py` |
