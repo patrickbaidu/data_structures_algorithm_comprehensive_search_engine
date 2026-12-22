@@ -13,7 +13,6 @@ def levenshtein(a, b):
         prev = cur
     return prev[-1]
 
-
 class BKTree:
     def __init__(self, dist=levenshtein):
         self.dist = dist
