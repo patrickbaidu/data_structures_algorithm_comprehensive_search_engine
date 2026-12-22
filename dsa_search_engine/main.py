@@ -5,7 +5,6 @@ from engine import SearchEngine
 
 here = os.path.dirname(os.path.abspath(__file__))
 
-
 def main():
     ap = argparse.ArgumentParser(description="Interactive search engine")
     ap.add_argument(
@@ -45,7 +44,6 @@ def main():
     root = tk.Tk()
     SearchApp(root, engine)
     root.mainloop()
-
 
 if __name__ == "__main__":
     main()
