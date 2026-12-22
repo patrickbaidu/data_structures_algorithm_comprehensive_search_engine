@@ -60,26 +60,21 @@ expected_titles = {
     "doc28_search_engines_inverted_index.txt": "Search Engines, Inverted Indexes, and TF-IDF Ranking",
 }
 
-
 def strip_ext(name):
     return name[:-4] if name.lower().endswith(".txt") else name
-
 
 def normalize(expected):
     return expected_titles.get(expected, strip_ext(expected))
 
-
 top_n = 5
 
 passed = failed = 0
-
 
 def check(ok, label, detail=""):
     global passed, failed
     passed += ok
     failed += not ok
     print(f"  [{'PASS' if ok else 'FAIL'}] {label}" + (f"  -> {detail}" if detail else ""))
-
 
 engine = SearchEngine(docs_dir)
 check(len(engine.index.docs) == 30, "all 30 documents are loaded", str(len(engine.index.docs)))
