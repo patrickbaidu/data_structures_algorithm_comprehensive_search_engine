@@ -4,7 +4,6 @@ from inverted_index import InvertedIndex
 from text_utils import stem, tokenize
 from trie import Trie
 
-
 class SearchEngine:
     def __init__(self, docs_dir):
         self.index = InvertedIndex()
