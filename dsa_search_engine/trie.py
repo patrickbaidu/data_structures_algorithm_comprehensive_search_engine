@@ -1,13 +1,11 @@
 from heap import top_k
 
-
 class TrieNode:
     __slots__ = ("children", "freq")
 
     def __init__(self):
         self.children = {}
         self.freq = 0
-
 
 class Trie:
     def __init__(self):
