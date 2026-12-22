@@ -3,7 +3,6 @@ stopwords = frozenset("""a an are as at be by can for from has have if in into i
     while with without so than also each every both do does more most other
     where what who how""".split())
 
-
 def tokenize(text):
     tokens = []
     current = []
@@ -16,7 +15,6 @@ def tokenize(text):
     if current:
         tokens.append("".join(current))
     return tokens
-
 
 def stem(word):
     if len(word) > 4 and word.endswith("ies"):
