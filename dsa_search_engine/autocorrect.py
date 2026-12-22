@@ -1,7 +1,6 @@
 from edit_distance import BKTree, levenshtein
 from text_utils import tokenize
 
-
 class Autocorrector:
     def __init__(self, vocab_freq, known_words):
         self.vocab = vocab_freq
