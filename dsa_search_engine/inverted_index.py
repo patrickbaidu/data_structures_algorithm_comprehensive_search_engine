@@ -6,7 +6,6 @@ title_boost = 1.5
 phrase_boost = 2.0
 coverage_power = 2
 
-
 class Document:
     def __init__(self, doc_id, filename, text):
         self.doc_id = doc_id
@@ -14,11 +13,9 @@ class Document:
         self.text = text
         self.title_stems = set()
 
-
 class Result:
     def __init__(self, doc, score, snippet, stems):
         self.doc, self.score, self.snippet, self.stems = doc, score, snippet, stems
-
 
 def _title_stems(filename, text):
     name = filename.rsplit(".", 1)[0]
@@ -28,7 +25,6 @@ def _title_stems(filename, text):
     first_line = text.split("\n", 1)[0]
     words = tokenize(" ".join(parts)) + tokenize(first_line)
     return {stem(w) for w in words if w not in stopwords}
-
 
 class InvertedIndex:
     def __init__(self):
