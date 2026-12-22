@@ -40,7 +40,6 @@ class MinHeap:
                 i = smallest
         return top
 
-
 def top_k(items, k, better):
     heap = MinHeap(lambda a, b: better(b, a))
     for item in items:
