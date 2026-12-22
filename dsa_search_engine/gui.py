@@ -42,10 +42,8 @@ topics = [
     ("Networking & Security", "Protocols, firewalls and crypto", "firewall"),
 ]
 
-
 def blend(c1, c2, t):
     return tuple(round(c1[i] + (c2[i] - c1[i]) * t) for i in range(3))
-
 
 def gradient_color(t):
     if t < 0.5:
@@ -53,7 +51,6 @@ def gradient_color(t):
     else:
         r, g, b = blend(gradient_stops[1], gradient_stops[2], (t - 0.5) * 2)
     return f"#{r:02x}{g:02x}{b:02x}"
-
 
 class SearchApp:
     MAX_SUGGESTIONS = 6
